@@ -1,0 +1,44 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# ML/DL model files
+*.pkl
+*.h5
+*.keras
+*.pt
+*.pth
+
+# Dataset files
+*.csv
+*.xlsx
+*.xls
+
+# Environment variables
+.env
+
+# Streamlit cache/config
+.streamlit/
+
+# VS Code settings
+.vscode/
+
+# Jupyter Notebook cache
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Generated reports
+*.pdf
+
+# Temporary files
+temp/
+tmp/
